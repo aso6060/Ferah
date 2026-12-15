@@ -1,0 +1,432 @@
+A	Discord	1	discord		R	discord\Cache\Cache_Data
+A	Discord	1	discord		R	discord\Code Cache
+A	Discord	1	discord		R	discord\GPUCache
+A	Discord	1	discord		R	discord\logs
+A	Microsoft Teams	1	Teams		R	Microsoft\Teams\Cache
+A	Slack	1	Slack		R	Slack\Cache\Cache_Data
+A	Slack	1	Slack		R	Slack\Code Cache
+A	Slack	1	Slack		R	Slack\GPUCache
+A	Slack	1	Slack		R	Slack\logs
+A	Zoom	1			R	Zoom\data\Cache
+A	Zoom	1			R	Zoom\data\GPUCache
+A	Zoom	1			R	Zoom\data\logs
+A	Zoom	1	Zoom		R	Zoom\logs
+A	Telegram	1	Telegram		R	Telegram Desktop\tdata\emoji
+A	VS Code	1	Code		R	Code\Cache\Cache_Data
+A	VS Code	1	Code		R	Code\Code Cache
+A	VS Code	1	Code		R	Code\GPUCache
+A	VS Code	1	Code		R	Code\CachedData
+A	VS Code	1	Code		R	Code\CachedExtensions
+A	VS Code	1	Code		R	Code\CachedExtensionVSIXs
+A	VS Code	1	Code		R	Code\logs
+D	JetBrains IDEs	1		caches	L	JetBrains
+A	OBS Studio	1	obs64		R	obs-studio\logs
+A	OBS Studio	1	obs64		R	obs-studio\profiler_data
+D	Adobe Creative Cloud	1			L	Adobe\AcroCef\Cache
+D	Adobe Creative Cloud	1			R	Adobe\Common\Media Cache Files
+D	Adobe Creative Cloud	1			R	Adobe\Common\Media Cache
+D	npm	1			L	npm-cache
+D	npm	1			R	npm-cache
+D	Yarn	1			L	Yarn\Cache
+D	Bun	1			H	.bun\install\cache
+D	pip	1			L	pip\Cache
+D	Pipenv	1			L	pipenv\pipenv\Cache
+D	NuGet	1			L	NuGet\v3-cache
+D	NuGet	1			L	NuGet\plugins-cache
+D	sccache	1			L	Mozilla\sccache\cache
+D	Cargo/Rust	1			H	.cargo\registry\cache
+D	Cargo/Rust	1			H	.cargo\registry\src
+D	Cargo/Rust	1			H	.cargo\git\checkouts
+D	Go Module	1			H	go\pkg\mod\cache
+D	Gradle	1			H	.gradle\caches
+D	Gradle	1			H	.gradle\daemon
+A	Modern MTR	1	Modern MTR		R	Modern MTR\Cache\Cache_Data
+A	Modern MTR	1	Modern MTR		R	Modern MTR\Code Cache
+A	Modern MTR	1	Modern MTR		R	Modern MTR\GPUCache
+D	Composer	1			L	Composer\cache
+A	Docker Desktop	1	Docker Desktop		R	Docker Desktop\cache
+A	Docker Desktop	1	Docker Desktop		R	Docker Desktop\Code Cache
+A	Docker Desktop	1	Docker Desktop		R	Docker Desktop\GPUCache
+A	Docker Desktop	1	Docker Desktop		L	Docker\log\host
+A	Docker Desktop	1	Docker Desktop		L	Docker\log\vm
+A	Cursor IDE	1	Cursor		R	Cursor\Cache\Cache_Data
+A	Cursor IDE	1	Cursor		R	Cursor\Code Cache
+A	Cursor IDE	1	Cursor		R	Cursor\GPUCache
+A	Cursor IDE	1	Cursor		R	Cursor\CachedData
+A	Cursor IDE	1	Cursor		R	Cursor\CachedExtensions
+A	Cursor IDE	1	Cursor		R	Cursor\logs
+A	Signal Desktop	1	Signal		R	Signal\Cache\Cache_Data
+A	Signal Desktop	1	Signal		R	Signal\GPUCache
+A	Postman	1	Postman		R	Postman\Cache\Cache_Data
+A	Postman	1	Postman		R	Postman\GPUCache
+A	Figma	1	Figma		R	Figma\Cache\Cache_Data
+A	Figma	1	Figma		R	Figma\GPUCache
+A	GitHub Desktop	1	GitHubDesktop		R	GitHub Desktop\Cache\Cache_Data
+A	GitHub Desktop	1	GitHubDesktop		R	GitHub Desktop\GPUCache
+A	VLC	1			R	vlc\art_cache
+A	Thunderbird	1	thunderbird	cache2	L	Thunderbird\Profiles
+A	GIMP	1		tmp	R	GIMP
+A	Blender	1		cache	R	Blender Foundation\Blender
+A	LibreOffice	1		cache	R	LibreOffice
+A	TeamViewer	1			R	TeamViewer\Logs
+A	Google Earth	1			L	Google\GoogleEarth\Cache
+A	Inkscape	1			L	inkscape\cache
+A	Krita	1			L	krita\cache
+A	FileZilla	1			R	FileZilla\cache
+A	fontconfig	1			L	fontconfig\cache
+A	Transmission	1			L	Transmission\cache
+D	Android Studio	1		caches	L	Google
+D	Unity Editor	1	Unity		L	Unity\cache
+D	Visual Studio	1		ComponentModelCache	L	Microsoft\VisualStudio
+A	Notion	1	Notion		R	Notion\Cache\Cache_Data
+A	Notion	1	Notion		R	Notion\Code Cache
+A	Notion	1	Notion		R	Notion\GPUCache
+A	Notion	1	Notion		R	Notion\logs
+A	Notion	1			R	Notion\Partitions\notion\Cache\Cache_Data
+A	Notion	1			R	Notion\Partitions\notion\Code Cache
+A	Notion	1			R	Notion\Partitions\notion\GPUCache
+A	Notion	1			R	Notion\Partitions\notion\DawnCache
+A	Notion	1			R	Notion\Partitions\notion\DawnGraphiteCache
+A	Notion	1			R	Notion\Partitions\notion\DawnWebGPUCache
+A	Notion	1			R	Notion\Partitions\notion\Shared Dictionary\cache
+A	Obsidian	1	obsidian		R	obsidian\Cache\Cache_Data
+A	Obsidian	1	obsidian		R	obsidian\Code Cache
+A	Obsidian	1	obsidian		R	obsidian\GPUCache
+A	WhatsApp Desktop	1	WhatsApp		R	WhatsApp\Cache\Cache_Data
+A	WhatsApp Desktop	1	WhatsApp		R	WhatsApp\Code Cache
+A	WhatsApp Desktop	1	WhatsApp		R	WhatsApp\GPUCache
+A	Bitwarden	1	Bitwarden		R	Bitwarden\Cache\Cache_Data
+A	Bitwarden	1	Bitwarden		R	Bitwarden\Code Cache
+A	Bitwarden	1	Bitwarden		R	Bitwarden\GPUCache
+A	1Password	1	1Password		R	1Password\Cache\Cache_Data
+A	1Password	1	1Password		R	1Password\Code Cache
+A	1Password	1	1Password		R	1Password\GPUCache
+D	Ruby Gem	1		cache	H	.gem
+D	Deno	7			L	deno\gen
+A	Claude Code	1			H	.claude\cache
+A	Claude	7	Claude		R	Claude\logs
+A	Claude	7			L	Claude\Logs
+A	Claude	7			L	Packages\Claude_pzs8sxrjxfjjc\LocalCache\Local\Claude\Logs
+A	Claude	7			H	.claude\debug
+A	Claude	7			H	.claude\logs
+A	Claude	7			R	Claude\Crashpad\reports
+A	Claude	7			L	Packages\Claude_pzs8sxrjxfjjc\LocalCache\Roaming\Claude\Crashpad\reports
+A	ChatGPT	1			L	Packages\OpenAI.ChatGPT-Desktop_2p2nqsd0c76g0\LocalCache\Roaming\ChatGPT\Cache\Cache_Data
+A	ChatGPT	1			L	Packages\OpenAI.ChatGPT-Desktop_2p2nqsd0c76g0\LocalCache\Roaming\ChatGPT\Code Cache
+A	ChatGPT	1			L	Packages\OpenAI.ChatGPT-Desktop_2p2nqsd0c76g0\LocalCache\Roaming\ChatGPT\GPUCache
+A	ChatGPT	1			L	Packages\OpenAI.ChatGPT-Desktop_2p2nqsd0c76g0\LocalCache\Roaming\ChatGPT\DawnGraphiteCache
+A	ChatGPT	1			L	Packages\OpenAI.ChatGPT-Desktop_2p2nqsd0c76g0\LocalCache\Roaming\ChatGPT\DawnWebGPUCache
+A	ChatGPT	1			L	Packages\OpenAI.ChatGPT-Desktop_2p2nqsd0c76g0\LocalCache\Roaming\ChatGPT\Shared Dictionary\cache
+A	ChatGPT	7			L	Packages\OpenAI.ChatGPT-Desktop_2p2nqsd0c76g0\LocalCache\Local\ChatGPT\Logs
+A	ChatGPT	7			L	Packages\OpenAI.ChatGPT-Desktop_2p2nqsd0c76g0\LocalCache\Roaming\ChatGPT\Crashpad\reports
+A	Codex	1			H	.codex\cache
+A	Codex Temporary Files	1			H	.codex\tmp
+A	Codex	1	Codex		R	Codex\Cache\Cache_Data
+A	Codex	1	Codex		R	Codex\Code Cache
+A	Codex	1	Codex		R	Codex\GPUCache
+A	Codex	1	Codex		R	Codex\DawnGraphiteCache
+A	Codex	1	Codex		R	Codex\DawnWebGPUCache
+A	Codex	1	Codex		R	Codex\Shared Dictionary\cache
+A	Codex	1			L	Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\Codex\Cache\Cache_Data
+A	Codex	1			L	Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\Codex\Code Cache
+A	Codex	1			L	Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\Codex\GPUCache
+A	Codex	1			L	Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\Codex\DawnGraphiteCache
+A	Codex	1			L	Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\Codex\DawnWebGPUCache
+A	Codex	1			L	Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\Codex\Shared Dictionary\cache
+A	Codex	1			L	Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\Codex\web\Codex\Default\Cache\Cache_Data
+A	Codex	1			L	Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\Codex\web\Codex\Default\Code Cache
+A	Codex	1			L	Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\Codex\web\Codex\Default\GPUCache
+A	Codex	1			L	Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\Codex\web\Codex\Default\DawnGraphiteCache
+A	Codex	1			L	Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\Codex\web\Codex\Default\DawnWebGPUCache
+A	Codex	1			L	Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\Codex\web\Codex\Default\Shared Dictionary\cache
+A	Codex	1			L	Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\Codex\web\Codex\codex-browser-app\Cache\Cache_Data
+A	Codex	1			L	Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\Codex\web\Codex\codex-browser-app\Code Cache
+A	Codex	1			L	Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\Codex\web\Codex\codex-browser-app\GPUCache
+A	Codex	1			L	Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\Codex\web\Codex\codex-browser-app\DawnGraphiteCache
+A	Codex	1			L	Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\Codex\web\Codex\codex-browser-app\DawnWebGPUCache
+A	Codex	1			L	Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\Codex\web\Codex\codex-browser-app\Shared Dictionary\cache
+A	Codex	1			L	Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\Codex\web\Codex\component_crx_cache
+A	Codex	1			L	Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\Codex\web\Codex\extensions_crx_cache
+A	Codex	1			L	Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\Codex\web\Codex\GrShaderCache
+A	Codex	1			L	Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\Codex\web\Codex\ShaderCache
+A	Codex	1			L	Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\Codex\web\Codex\GPUPersistentCache\DawnGraphiteCache
+A	Codex	7	Codex		R	Codex\logs
+A	Codex	7			L	Codex\Logs
+A	Codex	7			L	Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Codex\Logs
+A	Codex	7			R	Codex\Crashpad\reports
+A	Codex	7			L	Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\Codex\Crashpad\reports
+A	Codex	7			L	Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\Codex\web\Codex\Crashpad\reports
+A	GitHub Copilot	7			H	.copilot\logs
+A	Sublime Text	1			L	Sublime Text\Cache
+A	Termius	1	Termius		R	Termius\Cache\Cache_Data
+A	Termius	1	Termius		R	Termius\Code Cache
+A	Termius	1	Termius		R	Termius\GPUCache
+A	Ledger Live	1	Ledger Live		R	Ledger Live\Cache\Cache_Data
+A	Ledger Live	1	Ledger Live		R	Ledger Live\Code Cache
+A	Ledger Live	1	Ledger Live		R	Ledger Live\GPUCache
+D	node-gyp	1			L	node-gyp\Cache
+D	electron-builder	1			L	electron-builder\Cache
+D	Electron Runtime	1			L	electron\Cache
+D	ffmpeg-static	1			L	ffmpeg-static-nodejs\Cache
+A	CurseForge	1	CurseForge		R	CurseForge\Cache\Cache_Data
+A	CurseForge	1	CurseForge		R	CurseForge\Code Cache
+A	CurseForge	1	CurseForge		R	CurseForge\GPUCache
+A	CurseForge	1	CurseForge		R	CurseForge\logs
+A	Logitech G HUB	7	G HUB		R	G HUB\Cache\Cache_Data
+A	Logitech G HUB	7	G HUB		R	G HUB\Code Cache
+A	Logitech G HUB	7	G HUB		R	G HUB\GPUCache
+W	Logitech G HUB eski indirmeleri	7			P	LGHUB\cache
+A	Zen Browser	1	zen	cache2	L	Zen\Profiles
+A	qBittorrent	1			L	qBittorrent\logs
+A	HandBrake	1	HandBrake		R	HandBrake\logs
+A	Java Runtime	1			H	AppData\LocalLow\Sun\Java\Deployment\cache
+A	Windsurf IDE	1	Windsurf		R	Windsurf\Cache\Cache_Data
+A	Windsurf IDE	1	Windsurf		R	Windsurf\CachedData
+A	Windsurf IDE	1	Windsurf		R	Windsurf\CachedExtensions
+A	Windsurf IDE	1	Windsurf		R	Windsurf\logs
+A	Hyper Terminal	1	Hyper		R	Hyper\Cache\Cache_Data
+A	Hyper Terminal	1	Hyper		R	Hyper\Code Cache
+A	Hyper Terminal	1	Hyper		R	Hyper\GPUCache
+A	Linear	1	Linear		R	Linear\Cache\Cache_Data
+A	Linear	1	Linear		R	Linear\Code Cache
+A	Linear	1	Linear		R	Linear\GPUCache
+A	Todoist	1	Todoist		R	Todoist\Cache\Cache_Data
+A	Todoist	1	Todoist		R	Todoist\Code Cache
+A	Todoist	1	Todoist		R	Todoist\GPUCache
+A	Loom	1	Loom		R	Loom\Cache\Cache_Data
+A	Loom	1	Loom		R	Loom\Code Cache
+A	Loom	1	Loom		R	Loom\GPUCache
+D	Scoop	1			H	scoop\cache
+A	AWS CLI	1			H	.aws\cli\cache
+A	Google Cloud CLI	1	gcloud		R	gcloud\logs
+A	Google Cloud CLI	1			R	gcloud\cache
+A	Google Drive	1			L	Google\DriveFS\Logs
+A	Google Drive	1			L	Google\DriveFS\cef_cache\Cache\Cache_Data
+A	Google Drive	1			L	Google\DriveFS\cef_cache\Code Cache
+A	Google Drive	1			L	Google\DriveFS\cef_cache\component_crx_cache
+A	Google Drive	1			L	Google\DriveFS\cef_cache\Shared Dictionary\cache
+A	Spotify Store	1			L	Packages\SpotifyAB.SpotifyMusic_zpdnekdrzrea0\LocalCache\Spotify\Default\Cache\Cache_Data
+A	Spotify Store	1			L	Packages\SpotifyAB.SpotifyMusic_zpdnekdrzrea0\LocalCache\Spotify\Default\Code Cache
+A	Spotify Store	1			L	Packages\SpotifyAB.SpotifyMusic_zpdnekdrzrea0\LocalCache\Spotify\Default\GPUCache
+A	Spotify Store	1			L	Packages\SpotifyAB.SpotifyMusic_zpdnekdrzrea0\LocalCache\Spotify\Default\DawnCache
+A	Spotify Store	1			L	Packages\SpotifyAB.SpotifyMusic_zpdnekdrzrea0\LocalCache\Spotify\Default\DawnGraphiteCache
+A	Spotify Store	1			L	Packages\SpotifyAB.SpotifyMusic_zpdnekdrzrea0\LocalCache\Spotify\Default\DawnWebGPUCache
+A	Spotify Store	1			L	Packages\SpotifyAB.SpotifyMusic_zpdnekdrzrea0\LocalCache\Spotify\Default\Shared Dictionary\cache
+A	Spotify Store	1			L	Packages\SpotifyAB.SpotifyMusic_zpdnekdrzrea0\LocalCache\Spotify\component_crx_cache
+A	Spotify Store	1			L	Packages\SpotifyAB.SpotifyMusic_zpdnekdrzrea0\LocalCache\Spotify\extensions_crx_cache
+A	Spotify Store	1			L	Packages\SpotifyAB.SpotifyMusic_zpdnekdrzrea0\LocalCache\Spotify\GraphiteDawnCache
+A	Spotify Store	1			L	Packages\SpotifyAB.SpotifyMusic_zpdnekdrzrea0\LocalCache\Spotify\GrShaderCache
+A	Spotify Store	1			L	Packages\SpotifyAB.SpotifyMusic_zpdnekdrzrea0\LocalCache\Spotify\ShaderCache
+A	Spotify Store	1			L	Packages\SpotifyAB.SpotifyMusic_zpdnekdrzrea0\LocalCache\Spotify\DashboardWidget\logs
+A	Spotify Store	1			L	Packages\SpotifyAB.SpotifyMusic_zpdnekdrzrea0\LocalCache\Spotify\DashboardWidget\Crashpad\reports
+A	Spotify Store	1			L	Packages\SpotifyAB.SpotifyMusic_zpdnekdrzrea0\LocalCache\Spotify\Launcher\Logs
+A	Spotify Store	1			L	Packages\SpotifyAB.SpotifyMusic_zpdnekdrzrea0\LocalCache\Spotify\Launcher\Crashpad\reports
+A	NVIDIA App	1	NVIDIA app		L	NVIDIA Corporation\NVIDIA app\CefCache\Cache\Cache_Data
+A	NVIDIA App	1	NVIDIA app		L	NVIDIA Corporation\NVIDIA app\CefCache\Code Cache
+A	NVIDIA App	1	NVIDIA app		L	NVIDIA Corporation\NVIDIA app\CefCache\GPUCache
+A	NVIDIA App	1	NVIDIA app		L	NVIDIA Corporation\NVIDIA app\CefCache\component_crx_cache
+A	NVIDIA App	1	NVIDIA app		L	NVIDIA Corporation\NVIDIA app\CefCache\extensions_crx_cache
+A	NVIDIA App	1	NVIDIA app		L	NVIDIA Corporation\NVIDIA app\CefCache\GraphiteDawnCache
+A	NVIDIA App	1	NVIDIA app		L	NVIDIA Corporation\NVIDIA app\CefCache\GrShaderCache
+A	NVIDIA App	1	NVIDIA app		L	NVIDIA Corporation\NVIDIA app\CefCache\ShaderCache
+A	NVIDIA App	1	NVIDIA app		P	NVIDIA Corporation\NVIDIA app\Logs
+W	NVIDIA eski sürücü indirmeleri	14			P	NVIDIA Corporation\Downloader
+W	AMD eski kurulum dosyaları	14			S	AMD
+A	JetBrains IDE	7		log	L	JetBrains
+A	EA	1			P	EA Desktop\Logs
+A	Microsoft Edge Update	1			P	Microsoft\EdgeUpdate\Log
+A	Firefox	7			R	Mozilla\Firefox\Crash Reports\submitted
+A	Firefox	7			R	Mozilla\Firefox\Crash Reports\events
+A	Firefox	7			R	Mozilla\Firefox\Crash Reports\glean
+A	Old Firefox Pending Crashes	30			R	Mozilla\Firefox\Crash Reports\pending
+A	Chocolatey	7			P	chocolatey\logs
+A	Bramblewatch	1	Bramblewatch		R	Bramblewatch\Cache\Cache_Data
+A	Bramblewatch	1	Bramblewatch		R	Bramblewatch\Code Cache
+A	Bramblewatch	1	Bramblewatch		R	Bramblewatch\GPUCache
+A	Bramblewatch	1	Bramblewatch		R	Bramblewatch\DawnGraphiteCache
+A	Bramblewatch	1	Bramblewatch		R	Bramblewatch\DawnWebGPUCache
+A	Bramblewatch	1	Bramblewatch		R	Bramblewatch\Shared Dictionary\cache
+A	Bramblewatch	1	Bramblewatch		R	Bramblewatch\logs
+A	Hearthglen	1	hearthglen		R	hearthglen\Cache\Cache_Data
+A	Hearthglen	1	hearthglen		R	hearthglen\Code Cache
+A	Hearthglen	1	hearthglen		R	hearthglen\GPUCache
+A	Hearthglen	1	hearthglen		R	hearthglen\DawnGraphiteCache
+A	Hearthglen	1	hearthglen		R	hearthglen\DawnWebGPUCache
+A	Hearthglen	1	hearthglen		R	hearthglen\Shared Dictionary\cache
+A	T3 Code	1	t3code		R	t3code\Cache\Cache_Data
+A	T3 Code	1	t3code		R	t3code\Shared Dictionary\cache
+A	T3 Code	1	t3code-v2		R	t3code-v2\Cache\Cache_Data
+A	T3 Code	1	t3code-v2		R	t3code-v2\Shared Dictionary\cache
+A	T3 Code	1	t3code		R	t3code\Code Cache
+A	T3 Code	1	t3code		R	t3code\GPUCache
+A	T3 Code	1	t3code		R	t3code\DawnGraphiteCache
+A	T3 Code	1	t3code		R	t3code\DawnWebGPUCache
+A	T3 Code	1	t3code-v2		R	t3code-v2\Code Cache
+A	T3 Code	1	t3code-v2		R	t3code-v2\GPUCache
+A	T3 Code	1	t3code-v2		R	t3code-v2\DawnGraphiteCache
+A	T3 Code	1	t3code-v2		R	t3code-v2\DawnWebGPUCache
+A	Spark Desktop	1			L	Spark Desktop\Code Cache
+A	Spark Desktop	1			L	Spark Desktop\GPUCache
+A	Spark Desktop	1			L	Spark Desktop\DawnGraphiteCache
+A	Spark Desktop	1			L	Spark Desktop\DawnWebGPUCache
+A	Pinokio	1	Pinokio		R	Pinokio\Cache\Cache_Data
+A	Pinokio	1	Pinokio		R	Pinokio\Code Cache
+A	Pinokio	1	Pinokio		R	Pinokio\GPUCache
+A	Pinokio	1	Pinokio		R	Pinokio\DawnGraphiteCache
+A	Pinokio	1	Pinokio		R	Pinokio\DawnWebGPUCache
+A	Granola	1	Granola		R	Granola\Cache\Cache_Data
+A	Granola	1	Granola		R	Granola\Code Cache
+A	Granola	1	Granola		R	Granola\GPUCache
+A	Granola	1	Granola		R	Granola\DawnGraphiteCache
+A	Granola	1	Granola		R	Granola\DawnWebGPUCache
+A	WSL Cleaner	1	wsl-cleaner		R	wsl-cleaner\Cache\Cache_Data
+A	WSL Cleaner	1	wsl-cleaner		R	wsl-cleaner\Code Cache
+A	WSL Cleaner	1	wsl-cleaner		R	wsl-cleaner\GPUCache
+A	WSL Cleaner	1	wsl-cleaner		R	wsl-cleaner\DawnGraphiteCache
+A	WSL Cleaner	1	wsl-cleaner		R	wsl-cleaner\DawnWebGPUCache
+A	T3 Code	7			H	.t3\userdata\logs
+D	Buzz Node Tools	1			R	Buzz\node-tools\cache
+A	Upscayl	1	Upscayl		R	Upscayl\Cache\Cache_Data
+A	Upscayl	1	Upscayl		R	Upscayl\Code Cache
+A	Upscayl	1	Upscayl		R	Upscayl\GPUCache
+A	Upscayl	1	Upscayl		R	Upscayl\DawnCache
+A	Upscayl	1	Upscayl		R	Upscayl\logs
+A	ToDesktop Builder	1	ToDesktop Builder		R	ToDesktop Builder\Cache\Cache_Data
+A	ToDesktop Builder	1	ToDesktop Builder		R	ToDesktop Builder\Code Cache
+A	ToDesktop Builder	1	ToDesktop Builder		R	ToDesktop Builder\GPUCache
+A	ToDesktop Builder	1	ToDesktop Builder		R	ToDesktop Builder\DawnGraphiteCache
+A	ToDesktop Builder	1	ToDesktop Builder		R	ToDesktop Builder\DawnWebGPUCache
+A	ToDesktop Builder	1	ToDesktop Builder		R	ToDesktop Builder\Shared Dictionary\cache
+A	ToDesktop Builder	1	ToDesktop Builder		R	ToDesktop Builder\logs
+A	Git Project Updater	1	git-project-updater		R	git-project-updater\Cache\Cache_Data
+A	Git Project Updater	1	git-project-updater		R	git-project-updater\Code Cache
+A	Git Project Updater	1	git-project-updater		R	git-project-updater\GPUCache
+A	Git Project Updater	1	git-project-updater		R	git-project-updater\DawnGraphiteCache
+A	Git Project Updater	1	git-project-updater		R	git-project-updater\DawnWebGPUCache
+A	Git Project Updater	1	git-project-updater		R	git-project-updater\Shared Dictionary\cache
+A	Git Project Updater	1	git-project-updater		R	git-project-updater\logs
+A	Polyscope	1	Polyscope		R	Polyscope\Cache\Cache_Data
+A	Polyscope	1	Polyscope		R	Polyscope\Code Cache
+A	Polyscope	1	Polyscope		R	Polyscope\GPUCache
+A	Polyscope	1	Polyscope		R	Polyscope\DawnGraphiteCache
+A	Polyscope	1	Polyscope		R	Polyscope\DawnWebGPUCache
+A	Polyscope	1	Polyscope		R	Polyscope\Shared Dictionary\cache
+A	Polyscope	1	Polyscope		R	Polyscope\logs
+A	ShurePlus MOTIV	1	ShurePlus MOTIV		R	ShurePlus MOTIV\Cache\Cache_Data
+A	ShurePlus MOTIV	1	ShurePlus MOTIV		R	ShurePlus MOTIV\Code Cache
+A	ShurePlus MOTIV	1	ShurePlus MOTIV		R	ShurePlus MOTIV\GPUCache
+A	ShurePlus MOTIV	1	ShurePlus MOTIV		R	ShurePlus MOTIV\logs
+A	Termius Beta	1	Termius Beta		R	Termius Beta\Cache\Cache_Data
+A	Termius Beta	1	Termius Beta		R	Termius Beta\Code Cache
+A	Termius Beta	1	Termius Beta		R	Termius Beta\GPUCache
+A	Termius Beta	1	Termius Beta		R	Termius Beta\DawnCache
+A	Termius Beta	1			R	Termius Beta\Crashpad\reports
+A	Zed Editor	1			L	Zed\node\cache
+A	Zed Editor	1			L	Zed\logs
+A	VS Code Insiders	1	Code - Insiders		R	Code - Insiders\Cache\Cache_Data
+A	VS Code Insiders	1	Code - Insiders		R	Code - Insiders\Code Cache
+A	VS Code Insiders	1	Code - Insiders		R	Code - Insiders\GPUCache
+A	VS Code Insiders	1	Code - Insiders		R	Code - Insiders\CachedData
+A	VS Code Insiders	1	Code - Insiders		R	Code - Insiders\CachedExtensionVSIXs
+A	VS Code Insiders	1	Code - Insiders		R	Code - Insiders\logs
+A	VSCodium	1	VSCodium		R	VSCodium\Cache\Cache_Data
+A	VSCodium	1	VSCodium		R	VSCodium\Code Cache
+A	VSCodium	1	VSCodium		R	VSCodium\GPUCache
+A	VSCodium	1	VSCodium		R	VSCodium\CachedData
+A	VSCodium	1	VSCodium		R	VSCodium\CachedExtensionVSIXs
+A	VSCodium	1	VSCodium		R	VSCodium\logs
+A	Discord PTB	1	discordptb		R	discordptb\Cache\Cache_Data
+A	Discord PTB	1	discordptb		R	discordptb\Code Cache
+A	Discord PTB	1	discordptb		R	discordptb\GPUCache
+A	Discord Canary	1	discordcanary		R	discordcanary\Cache\Cache_Data
+A	Discord Canary	1	discordcanary		R	discordcanary\Code Cache
+A	Discord Canary	1	discordcanary		R	discordcanary\GPUCache
+D	TypeScript Typings	1			L	Microsoft\TypeScript
+D	VS Code C/C++ IntelliSense	1			L	Microsoft\vscode-cpptools\ipch
+D	Go Build	1			L	go-build
+D	Poetry	1			L	pypoetry\Cache\cache
+D	Poetry	1			L	pypoetry\Cache\artifacts
+A	Windows Package Manager	7			L	Packages\Microsoft.DesktopAppInstaller_8wekyb3d8bbwe\LocalState\DiagOutputDir
+A	OneDrive	7			L	Microsoft\OneDrive\logs
+A	OneDrive	7			L	Microsoft\OneDrive\setup\logs
+D	Unreal Engine önbelleği (DDC)	1			L	UnrealEngine\Common\DerivedDataCache
+A	Google Antigravity	1	Antigravity		R	Antigravity\Cache\Cache_Data
+A	Google Antigravity	1	Antigravity		R	Antigravity\Code Cache
+A	Google Antigravity	1	Antigravity		R	Antigravity\GPUCache
+A	Google Antigravity	1	Antigravity		R	Antigravity\CachedData
+A	Google Antigravity	1	Antigravity		R	Antigravity\CachedExtensionVSIXs
+A	Google Antigravity	1	Antigravity		R	Antigravity\logs
+D	Hugging Face Xet	7			H	.cache\huggingface\xet
+A	LM Studio	1			L	LM-Studio\Cache\Cache_Data
+A	LM Studio	1			L	LM-Studio\Code Cache
+A	LM Studio	1			L	LM-Studio\GPUCache
+A	LM Studio	1			L	LM-Studio\logs
+A	LM Studio	1			H	.cache\lm-studio\server-logs
+A	LM Studio	1			H	.lmstudio\server-logs
+A	Insomnia	1	Insomnia		R	Insomnia\Cache\Cache_Data
+A	Insomnia	1	Insomnia		R	Insomnia\Code Cache
+A	Insomnia	1	Insomnia		R	Insomnia\GPUCache
+A	Insomnia	1	Insomnia		R	Insomnia\logs
+A	CapCut Desktop	1			L	CapCut\User Data\Log
+A	DaVinci Resolve	1			R	Blackmagic Design\DaVinci Resolve\Support\logs
+A	DaVinci Resolve	1			R	Blackmagic Design\DaVinci Resolve\Support\CrashDumps
+D	Adobe Camera Raw	1			L	Adobe\CameraRaw\Cache
+D	Adobe Camera Raw	1			L	Adobe\CameraRaw\Cache2
+A	Adobe Application	7			R	Adobe\CRLogs
+A	Adobe Application	7			R	Adobe\Logs
+A	Adobe Application	7			R	Adobe\After Effects\Logs
+A	Epic Games Launcher	1	EpicGamesLauncher		L	EpicGamesLauncher\Saved\webcache
+A	Epic Games Launcher	1	EpicGamesLauncher		L	EpicGamesLauncher\Saved\webcache_4430
+A	Epic Games Launcher	1	EpicGamesLauncher		L	EpicGamesLauncher\Saved\Logs
+A	Epic Games Launcher	7	EpicGamesLauncher		L	EpicGamesLauncher\Saved\webcache_4147
+A	EA App	1	EADesktop		L	Electronic Arts\EA Desktop\Logs
+A	EA App	1	EADesktop		L	Electronic Arts\EA Desktop\IGOCache
+A	EA App	1	EADesktop		L	EADesktop\cache
+A	EA App	1	EADesktop		L	Origin\cache
+A	Ubisoft Connect	1	upc		L	Ubisoft Game Launcher\cache
+A	Ubisoft Connect	1	upc		L	Ubisoft Game Launcher\logs
+A	GOG Galaxy	1	GalaxyClient		L	GOG.com\Galaxy\webcache
+A	GOG Galaxy	1	GalaxyClient		P	GOG.com\Galaxy\logs
+A	GOG Galaxy	1	GalaxyClient		P	GOG.com\Galaxy\webcache
+A	Battle.net	1			L	Battle.net\Cache
+A	Battle.net	1			L	Blizzard Entertainment\Battle.net\Logs
+A	Battle.net	1			R	Battle.net\Logs
+A	Riot Games	1	RiotClientServices		L	Riot Games\Riot Client\Logs
+A	Rockstar Games Launcher	1	Launcher		L	Rockstar Games\Launcher\cache
+A	Rockstar Games Launcher	1	Launcher		L	Rockstar Games\Launcher\logs
+A	itch.io	1	itch		R	itch\Cache\Cache_Data
+A	itch.io	1	itch		R	itch\logs
+A	Minecraft Java Edition	1	javaw		R	.minecraft\logs
+A	Minecraft Java Edition	1	javaw		R	.minecraft\crash-reports
+A	Minecraft Java Edition	1	javaw		R	.minecraft\webcache2
+A	Roblox	1	RobloxPlayerBeta		L	Roblox\logs
+A	Valorant	1	VALORANT-Win64-Shipping		L	VALORANT\Saved\Logs
+A	Valorant	1	VALORANT-Win64-Shipping		L	VALORANT\Saved\Crashes
+A	Fortnite	1	FortniteClient-Win64-Shipping		L	FortniteGame\Saved\Logs
+A	Fortnite	1	FortniteClient-Win64-Shipping		L	FortniteGame\Saved\Crashes
+A	Amazon Games	1			L	Amazon Games\Data\Logs
+A	Amazon Games	1			L	Amazon Games\App\CEFCache
+A	Overwolf / CurseForge	1			L	Overwolf\Log
+A	Overwolf / CurseForge	1			L	Overwolf\BrowserCache
+G	NVIDIA oyun önbelleği (shader)	1			L	NVIDIA\GLCache
+G	NVIDIA oyun önbelleği (shader)	1			L	NVIDIA\DXCache
+G	NVIDIA oyun önbelleği (shader)	1			L	NVIDIA Corporation\NV_Cache
+G	NVIDIA oyun önbelleği (shader)	1			P	NVIDIA Corporation\NV_Cache
+G	NVIDIA oyun önbelleği (shader)	1			H	AppData\LocalLow\NVIDIA\DXCache
+G	NVIDIA oyun önbelleği (shader)	1			H	AppData\LocalLow\NVIDIA\PerDriverVersion\DXCache
+G	AMD oyun önbelleği (shader)	1			L	AMD\DxCache
+G	AMD oyun önbelleği (shader)	1			L	AMD\GLCache
+G	AMD oyun önbelleği (shader)	1			L	AMD\VkCache
+G	Intel oyun önbelleği (shader)	1			L	Intel\ShaderCache
+G	CUDA önbelleği	1			R	NVIDIA\ComputeCache
+A	Steam	1	steam		L	Steam\htmlcache
+A	Steam	1	steam		X	Steam\appcache\httpcache
+A	Steam	1	steam		X	Steam\logs
+A	Steam	1	steam		X	Steam\dumps
+T	İnternet önbelleği	2			L	Microsoft\Windows\INetCache
+T	Çökme kayıtları	7			L	CrashDumps
+T	Hata raporları	7			L	Microsoft\Windows\WER
+T	.NET kayıtları	7			L	Microsoft\CLR_v4.0\UsageLogs
+T	.NET kayıtları (32 bit)	7			L	Microsoft\CLR_v4.0_32\UsageLogs
+T	Uzak masaüstü önbelleği	7			L	Microsoft\Terminal Server Client\Cache
+G	DirectX oyun önbelleği (shader)	1			L	D3DSCache

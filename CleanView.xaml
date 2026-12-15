@@ -1,0 +1,92 @@
+<UserControl x:Class="Ferah.CleanView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:v="clr-namespace:Ferah">
+  <Grid>
+    <Grid.ColumnDefinitions><ColumnDefinition Width="240"/><ColumnDefinition Width="24"/><ColumnDefinition/></Grid.ColumnDefinitions>
+    <Grid>
+      <Grid.RowDefinitions><RowDefinition/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+      <Grid Width="210" Height="228" VerticalAlignment="Center">
+        <v:Gauge x:Name="Dial" Width="210"/>
+        <StackPanel VerticalAlignment="Bottom">
+          <TextBlock x:Name="Amount" FontSize="34" FontWeight="SemiBold" HorizontalAlignment="Center" FontFamily="Segoe UI Variable Display, Segoe UI"/>
+          <TextBlock x:Name="Caption" Style="{StaticResource Sub}" FontSize="14" HorizontalAlignment="Center" MaxWidth="200" TextAlignment="Center"
+                     AutomationProperties.LiveSetting="Polite"/>
+        </StackPanel>
+      </Grid>
+      <Button x:Name="Go" Grid.Row="1" Style="{StaticResource Primary}" Height="54" FontSize="17" Click="GoClick"/>
+      <TextBlock Grid.Row="2" Style="{StaticResource Sub}" Margin="0,16,0,6" TextAlignment="Center" TextWrapping="Wrap"
+                 Text="Fotoğraf, belge, oyun ve programların silinmez."/>
+    </Grid>
+
+    <Border Grid.Column="2" CornerRadius="16" Background="{StaticResource Surface}" Padding="12,16,4,8">
+      <DockPanel>
+        <DockPanel DockPanel.Dock="Top" Margin="10,0,14,6">
+          <StackPanel x:Name="Drives" DockPanel.Dock="Right" Orientation="Horizontal"/>
+          <TextBlock Text="Ne temizlensin?" FontSize="18" FontWeight="SemiBold" VerticalAlignment="Center"/>
+        </DockPanel>
+        <ScrollViewer VerticalScrollBarVisibility="Auto" Focusable="False">
+          <ItemsControl x:Name="Groups" Focusable="False" Margin="0,0,8,0">
+            <ItemsControl.ItemTemplate>
+              <DataTemplate>
+                <StackPanel>
+                  <TextBlock Text="{Binding Section}" Visibility="{Binding SectionShown}" Foreground="{StaticResource Accent}" FontSize="13" FontWeight="SemiBold" Margin="10,10,0,4" AutomationProperties.HeadingLevel="Level2"/>
+                  <DockPanel>
+                    <Button DockPanel.Dock="Right" Content="{Binding Arrow}" Click="ExpandClick" IsEnabled="{Binding HasDetail}" AutomationProperties.Name="{Binding ArrowName}" ToolTip="Ayrıntı"
+                            Width="36" Height="36" VerticalAlignment="Center" Cursor="Hand" FontFamily="Segoe Fluent Icons, Segoe MDL2 Assets" FontSize="12" Foreground="{StaticResource Muted}" FocusVisualStyle="{StaticResource Focus}">
+                      <Button.Template>
+                        <ControlTemplate TargetType="Button">
+                          <Border x:Name="B" Background="Transparent" CornerRadius="8"><ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/></Border>
+                          <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="B" Property="Background" Value="#1F2C30"/></Trigger>
+                            <Trigger Property="IsEnabled" Value="False"><Setter Property="Opacity" Value="0"/></Trigger>
+                          </ControlTemplate.Triggers>
+                        </ControlTemplate>
+                      </Button.Template>
+                    </Button>
+                    <CheckBox Style="{StaticResource Tick}" IsChecked="{Binding Selected}" IsEnabled="{Binding Any}" AutomationProperties.Name="{Binding Name}">
+                      <DockPanel>
+                        <TextBlock DockPanel.Dock="Right" Text="{Binding SizeText}" FontSize="15" FontWeight="SemiBold" Margin="12,0,4,0" VerticalAlignment="Center"/>
+                        <StackPanel>
+                          <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="{Binding Name}" FontSize="15" VerticalAlignment="Center"/>
+                            <v:Help Text="{Binding About}"/>
+                          </StackPanel>
+                          <TextBlock Text="{Binding Info}" FontSize="12.5" Foreground="{StaticResource Muted}" TextTrimming="CharacterEllipsis"/>
+                        </StackPanel>
+                      </DockPanel>
+                    </CheckBox>
+                  </DockPanel>
+                  <ItemsControl ItemsSource="{Binding Shown}" Focusable="False" Margin="32,0,36,4">
+                    <ItemsControl.ItemTemplate>
+                      <DataTemplate>
+                        <CheckBox Style="{StaticResource Tick}" IsChecked="{Binding Selected}" MouseDoubleClick="RowOpen" ToolTip="{Binding Places}" AutomationProperties.Name="{Binding Name}">
+                          <DockPanel>
+                            <TextBlock DockPanel.Dock="Right" Text="{Binding SizeText}" MinWidth="60" TextAlignment="Right" FontSize="13" Margin="12,0,4,0" VerticalAlignment="Center"/>
+                            <ContentPresenter DockPanel.Dock="Right" Content="{Binding Warn}" ContentTemplate="{StaticResource Badge}" VerticalAlignment="Center"/>
+                            <StackPanel>
+                              <TextBlock Text="{Binding Name}" FontSize="13.5" TextTrimming="CharacterEllipsis"/>
+                              <TextBlock Text="{Binding Detail}" FontSize="12" Foreground="{StaticResource Muted}" TextTrimming="CharacterEllipsis"/>
+                            </StackPanel>
+                          </DockPanel>
+                        </CheckBox>
+                      </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                  </ItemsControl>
+                  <Button Content="{Binding More}" Visibility="{Binding MoreShown}" Click="MoreClick" HorizontalAlignment="Left" Margin="62,0,0,6" Cursor="Hand" FontSize="12.5" Foreground="{StaticResource Accent}" FocusVisualStyle="{StaticResource Focus}">
+                    <Button.Template>
+                      <ControlTemplate TargetType="Button">
+                        <Border x:Name="B" Background="Transparent" CornerRadius="8" Padding="12,7"><ContentPresenter/></Border>
+                        <ControlTemplate.Triggers><Trigger Property="IsMouseOver" Value="True"><Setter TargetName="B" Property="Background" Value="#1F2C30"/></Trigger></ControlTemplate.Triggers>
+                      </ControlTemplate>
+                    </Button.Template>
+                  </Button>
+                </StackPanel>
+              </DataTemplate>
+            </ItemsControl.ItemTemplate>
+          </ItemsControl>
+        </ScrollViewer>
+      </DockPanel>
+    </Border>
+  </Grid>
+</UserControl>

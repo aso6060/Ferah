@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <RollForward>Major</RollForward>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>Ferah</AssemblyName>
+    <RootNamespace>Ferah</RootNamespace>
+    <Version>0.5.0</Version>
+    <TieredPGO>false</TieredPGO>
+    <ApplicationIcon>logo.ico</ApplicationIcon>
+    <Product>Ferah</Product>
+    <AssemblyTitle>Ferah</AssemblyTitle>
+    <DebugType>none</DebugType>
+    <ConcurrentGarbageCollection>false</ConcurrentGarbageCollection>
+  </PropertyGroup>
+  <ItemGroup>
+    <RuntimeHostConfigurationOption Include="System.GC.ConserveMemory" Value="9" />
+    <Resource Include="logo.ico;logo.png" />
+    <EmbeddedResource Include="rules.tsv" LogicalName="rules.tsv" />
+    <EmbeddedResource Include="winapp2.tsv" LogicalName="winapp2.tsv" />
+  </ItemGroup>
+</Project>
